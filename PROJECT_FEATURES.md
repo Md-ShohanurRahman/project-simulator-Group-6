@@ -27,3 +27,10 @@ Acceptance criteria: The system saves the route with its stops.
 As a transport manager, I want to assign buses to routes so that each route has an assigned bus.
 
 Acceptance criteria: The assigned bus appears in the route details. 
+
+
+* View the bus list
+
+As a transport manager, I want to view the bus list, so that I can monitor available bus.
+
+Acceptance Criteria: The system displays all registered buses.
